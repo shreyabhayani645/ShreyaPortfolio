@@ -78,7 +78,7 @@ export default function Page() {
 
                                 <div>
                                     <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight text-zinc-900 dark:text-zinc-100">Shreya Bhayani</h1>
-                                    <p className="mt-2 text-sm md:text-base text-zinc-600 dark:text-zinc-300 font-medium">Full Stack Developer</p>
+                                    <p className="mt-2 text-sm md:text-base text-zinc-600 dark:text-zinc-300 font-medium">Full Stack Web Developer</p>
                                 </div>
 
                                 <motion.p variants={item} className="text-zinc-700 dark:text-zinc-300 leading-7">
@@ -170,7 +170,7 @@ export default function Page() {
                     </motion.section>
 
                     <footer id="contact" className="mt-10 text-center text-sm text-zinc-600 dark:text-zinc-400">
-                        <p>© {new Date().getFullYear()} Shreya Bhayani — Full Stack Developer • <a href="https://www.linkedin.com/in/shreya-bhayani-6a4b5c/" target="_blank" rel="noreferrer" className="underline">LinkedIn</a></p>
+                        <p>© {new Date().getFullYear()} Shreya Bhayani — Full Stack Web Developer • <a href="https://www.linkedin.com/in/shreya-bhayani-6a4b5c/" target="_blank" rel="noreferrer" className="underline">LinkedIn</a></p>
                     </footer>
                 </main>
             </div>
